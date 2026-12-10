@@ -36,4 +36,4 @@ Universitas Putra Indonesia YPTK Padang
 ![Daftar Kost](spk-mahasiswa/02.Daftar_Rumah_Kost.png)
 
 ### 3. Data Kriteria
-![Data Kriteria](spk-mahasiswa/03.Data Kriteria.png)
+![Data Kriteria](spk-mahasiswa/03.Data_Kriteria.png)
