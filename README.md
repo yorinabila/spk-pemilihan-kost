@@ -30,10 +30,10 @@ Universitas Putra Indonesia YPTK Padang
 ## Tampilan Aplikasi
 
 ### 1. Halaman Beranda
-![Beranda](screenshots/01-beranda.png)
+![Beranda](spk-mahasiswa/SCREENSHOT/01-beranda.png)
 
 ### 2. Daftar Kost
-![Daftar Kost](screenshots/02-daftar-kost.png)
+![Daftar Kost](spk-mahasiswa/SCREENSHOT/02-daftar-kost.png)
 
 ### 3. Data Kriteria
-![Data Kriteria](screenshots/03-data-kriteria.png)
+![Data Kriteria](spk-mahasiswa/SCREENSHOT/03-data-kriteria.png)
