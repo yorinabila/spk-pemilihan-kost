@@ -26,3 +26,14 @@ Proyek ini dikembangkan sebagai bagian dari kegiatan akademik untuk menerapkan p
 **Yori Nabila Putry**  
 Mahasiswa Teknik Informatika  
 Universitas Putra Indonesia YPTK Padang
+
+## Tampilan Aplikasi
+
+### 1. Halaman Beranda
+![Beranda](screenshots/01-beranda.png)
+
+### 2. Daftar Kost
+![Daftar Kost](screenshots/02-daftar-kost.png)
+
+### 3. Data Kriteria
+![Data Kriteria](screenshots/03-data-kriteria.png)
